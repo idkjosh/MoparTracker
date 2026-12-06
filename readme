@@ -1,7 +1,48 @@
-echo "# MoparTracker" >> README.md
-git init
-git add README.md
-git commit -m "first commit"
-git branch -M main
-git remote add origin https://github.com/idkjosh/MoparTracker.git
-git push -u origin main
+
+# MoparTrack 🚗
+
+**Your vehicle. Your records. All in one place.**
+
+MoparTrack is an open-source vehicle management platform designed for car enthusiasts and everyday drivers. It aims to make vehicle ownership easier by bringing maintenance records, repairs, modifications, fuel expenses, and vehicle information together in one place.
+
+## Features
+
+- Vehicle profiles and specifications
+- Maintenance and service history
+- Repair tracking
+- Modification and upgrade tracking
+- Fuel expense tracking
+- Maintenance reminders
+- Clean and easy-to-use dashboard
+
+## Project Goals
+
+The goal is to build a modern, reliable platform that helps drivers stay organized, understand their vehicle expenses, and keep track of their vehicle's history.
+
+## Technology
+
+- HTML
+- CSS
+- JavaScript
+
+## Project Status
+
+Currently in early development. Features and improvements are being planned and added as development progresses.
+
+## Future Plans
+
+- Interactive vehicle dashboard
+- Expense charts and reports
+- Multiple vehicle support
+- Service reminder system
+- Mobile-friendly design
+- User accounts and data storage
+
+## Contributing
+
+Contributions, suggestions, and feedback are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+This project is licensed under the MIT License.
+
